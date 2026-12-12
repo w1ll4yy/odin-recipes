@@ -7,4 +7,16 @@ The topics I learned the following:
 - HTML boilerplat (basic structure)
 - Texts
 - Lists
-- Images
+- ImagesS
+
+odin-recipes/
+├── img/
+│   ├── lasagna.jpg
+│   ├── lumpia.jpg
+│   └── egg-fried-rice.jpg
+├── recipes/
+│   ├── lasagna.html
+│   ├── lumpia.html
+│   └── egg-fried-rice.html
+├── index.html
+└── README.md
